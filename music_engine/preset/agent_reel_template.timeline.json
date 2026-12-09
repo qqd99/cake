@@ -1,0 +1,14 @@
+{
+  "duration_s": 32.0,
+  "target_bpm": "auto",
+  "seamless_loop": true,
+  "form_name": "reel_reveal_loop",
+  "strict_clock": true,
+  "seed": "random",
+  "sound_world": "auto",
+  "melody_engine": "expressive",
+  "history_file": "agent_melody_history.json",
+  "voice_profile": "progressive_house",
+  "harmony": 0.92,
+  "drop_impact": "chord_stab"
+}

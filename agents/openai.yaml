@@ -1,0 +1,4 @@
+interface:
+  display_name: "Recipe Reel Production"
+  short_description: "Build and score looping pixel-art recipe reels"
+  default_prompt: "Use $recipe-reel-production to turn my cooking reference into a finished looping recipe reel."

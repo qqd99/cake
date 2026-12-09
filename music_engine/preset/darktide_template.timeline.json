@@ -1,0 +1,15 @@
+{
+  "duration_s": 38.7,
+  "target_bpm": "auto",
+  "seamless_loop": false,
+  "form_name": "darktide_assault",
+  "strict_clock": true,
+  "seed": "random",
+  "sound_world": "darktide_auto",
+  "melody_engine": "expressive",
+  "history_file": "agent_darktide_history.json",
+  "voice_profile": "progressive_house",
+  "darkness": 0.9,
+  "grit": 0.85,
+  "harmony": 0.88
+}

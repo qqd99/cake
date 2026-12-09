@@ -1,0 +1,15 @@
+{
+  "fps": 60,
+  "frames": 240,
+  "substeps": 4,
+  "trajectory": { "maxStep": 0.30, "maxAngleStepDeg": 30, "accelWarn": 0.5, "ignore": [] },
+  "shape": { "maxBoxStepRatio": 0.25, "maxWorldSize": 50, "ignore": [] },
+  "colliders": {
+    "knife_blade": { "object": "knife", "shape": "box", "size": [0.02, 0.02, 0.10] },
+    "bowl_outer": { "object": "bowl", "shape": "box", "size": [0.02, 0.45, 0.90], "offset": [0, 0.225, 0] }
+  },
+  "pairs": [
+    { "a": "knife_blade", "b": "bowl_outer", "maxDepth": 0.001 }
+  ],
+  "nameplate": { "match": "Deconstructia", "samples": [5, 3], "minVisible": 0.9, "minPixelHeight": 6, "hudFraction": 0.13 }
+}

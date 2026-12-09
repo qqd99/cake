@@ -1,0 +1,15 @@
+{
+  "duration_s": 33.333,
+  "target_bpm": "auto",
+  "seamless_loop": true,
+  "form_name": "anime_complextro",
+  "strict_clock": true,
+  "seed": "random",
+  "sound_world": "anime_rave_auto",
+  "melody_engine": "expressive",
+  "history_file": "agent_anime_rave_history.json",
+  "voice_profile": "progressive_house",
+  "darkness": 0.45,
+  "grit": 0.72,
+  "harmony": 0.88
+}

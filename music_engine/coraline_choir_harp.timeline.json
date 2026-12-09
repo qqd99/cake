@@ -1,0 +1,18 @@
+{
+  "duration_s": 32.0,
+  "target_bpm": 105.0,
+  "seamless_loop": true,
+  "form_name": "reel_reveal_loop",
+  "strict_clock": true,
+  "seed": "random",
+  "sound_world": "plucked_harp_cinematic",
+  "intro_style": "broken_octaves_8th",
+  "melody_engine": "expressive",
+  "melody_archetype": "lyrical_stepwise",
+  "history_file": "agent_melody_history.json",
+  "voice_profile": "progressive_house",
+  "harmony": 0.94,
+  "drop_impact": "chord_stab",
+  "choir_mode": "gibberish",
+  "choir_ensemble": 1
+}

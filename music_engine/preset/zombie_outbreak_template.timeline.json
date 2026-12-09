@@ -1,0 +1,15 @@
+{
+  "duration_s": 33.5,
+  "target_bpm": "auto",
+  "seamless_loop": false,
+  "form_name": "outbreak_cinematic",
+  "strict_clock": true,
+  "seed": "random",
+  "sound_world": "outbreak_cyber_arp",
+  "melody_engine": "expressive",
+  "history_file": "agent_outbreak_history.json",
+  "voice_profile": "progressive_house",
+  "darkness": 0.92,
+  "grit": 0.88,
+  "harmony": 0.82
+}

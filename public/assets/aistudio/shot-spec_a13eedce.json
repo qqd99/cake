@@ -1,0 +1,178 @@
+{
+  "duration_s": 32.0,
+  "fps": 60,
+  "internal_resolution": [270, 480],
+  "output_resolution": [1080, 1920],
+  "hud_max_height_px": 60,
+  "v6_guardrails": {
+    "container_width_fraction": [0.68, 0.82],
+    "safe_focus_center": [0.50, 0.56],
+    "raw_crab_wok_ratio": 0.38,
+    "quarter_bowl_ratio": 0.32,
+    "ice_glass_ratio": 0.28,
+    "floor_clearance_invariant": "clampVesselAboveFloor(y, tiltX, tiltZ, outerRadius, halfHeight, 0.03)",
+    "warm_shadow_dim_tint": [0.68, 0.48, 0.34]
+  },
+  "shots": [
+    {
+      "shot_id": "hero_open",
+      "station": "hero",
+      "time_range": [0.00, 1.60],
+      "ref_range": [50.80, 52.40],
+      "camera": { "fov": 33, "pitch_deg": 29, "az_deg": 3, "dist": 4.75, "target": [-0.26, 0.52, 0.28] },
+      "key_action": "Centered cracked golden claw tearing jagged flaky meat over warm deep-orange cooked crab plate."
+    },
+    {
+      "shot_id": "spin_raw",
+      "station": "spin",
+      "time_range": [1.60, 3.00],
+      "ref_range": [0.00, 1.40],
+      "camera": { "fov": 36, "pitch_deg": 58, "az_deg": 6, "dist": 5.40, "target": [0.0, 0.72, 0.04] },
+      "key_action": "Full wok centered ~78% viewport width; 4 non-overlapping 1.65x raw crabs (~65% wok fill) execute clutch-shakes then toss launch."
+    },
+    {
+      "shot_id": "spin_cooked",
+      "station": "spin",
+      "time_range": [3.00, 4.33],
+      "ref_range": [1.40, 2.73],
+      "camera": { "fov": 36, "pitch_deg": 54, "az_deg": 9, "dist": 5.30, "target": [0.0, 0.72, 0.04] },
+      "key_action": "Cooked golden-glazed crab quarters accelerate under gravity (g=18) into heaped central mound inside full wok rim."
+    },
+    {
+      "shot_id": "prep_tray",
+      "station": "prep",
+      "time_range": [4.33, 5.55],
+      "ref_range": [2.73, 3.95],
+      "camera": { "fov": 36, "pitch_deg": 72, "az_deg": 3, "dist": 5.45, "target": [0.0, 0.25, 0.04] },
+      "key_action": "Tray starts dead-center; crab with welded elbow/paddles lifts smoothly centered (~60% frame width)."
+    },
+    {
+      "shot_id": "prep_peel",
+      "station": "prep",
+      "time_range": [5.55, 7.15],
+      "ref_range": [3.95, 5.55],
+      "camera": { "fov": 32, "pitch_deg": 56, "az_deg": 5, "dist": 3.85, "target": [-0.06, 0.24, 0.02] },
+      "key_action": "Full crab carapace hinges open cleanly with zero leg cropping."
+    },
+    {
+      "shot_id": "prep_halve",
+      "station": "prep",
+      "time_range": [7.15, 8.80],
+      "ref_range": [5.55, 7.20],
+      "camera": { "fov": 32, "pitch_deg": 54, "az_deg": 6, "dist": 3.80, "target": [-0.06, 0.24, 0.02] },
+      "key_action": "Shears trim gills and bisect crab cleanly into 2 solid halves at 8.35s."
+    },
+    {
+      "shot_id": "prep_quarter",
+      "station": "prep",
+      "time_range": [8.80, 9.90],
+      "ref_range": [7.20, 8.30],
+      "camera": { "fov": 32, "pitch_deg": 52, "az_deg": 7, "dist": 3.73, "target": [-0.06, 0.24, 0.02] },
+      "key_action": "4 quarters grouped cleanly within center 60% of frame (zero empty center void)."
+    },
+    {
+      "shot_id": "coat",
+      "station": "coat",
+      "time_range": [9.90, 12.60],
+      "ref_range": [8.30, 11.00],
+      "camera": { "fov": 36, "pitch_deg": 54, "az_deg": 6, "dist": 5.25, "target": [0.0, 0.38, 0.08] },
+      "key_action": "Full bowl centered; 1.45x crab quarters tossed with hard floor clearance, then poured cleanly into visible black wok."
+    },
+    {
+      "shot_id": "fry_entry",
+      "station": "fry",
+      "time_range": [12.60, 13.20],
+      "ref_range": [12.60, 13.20],
+      "camera": { "fov": 36, "pitch_deg": 48, "az_deg": 12, "dist": 4.55, "target": [0.0, 0.90, 0.08] },
+      "key_action": "12 crab quarters sizzling inside full wok rim."
+    },
+    {
+      "shot_id": "fry_claw_macro",
+      "station": "fry",
+      "time_range": [13.20, 14.05],
+      "ref_range": [13.20, 14.05],
+      "camera": { "fov": 28, "pitch_deg": 24, "az_deg": 12, "dist": 2.35, "target": [0.0, 1.02, 0.12] },
+      "key_action": "Centered 60-deg upright red-and-white claw sizzling in white oil foam."
+    },
+    {
+      "shot_id": "fry_stir",
+      "station": "fry",
+      "time_range": [14.05, 15.10],
+      "ref_range": [16.00, 17.05],
+      "camera": { "fov": 35, "pitch_deg": 48, "az_deg": 12, "dist": 4.45, "target": [0.0, 0.92, 0.08] },
+      "key_action": "Wooden spatula turns golden pieces."
+    },
+    {
+      "shot_id": "fry_pinch",
+      "station": "fry",
+      "time_range": [15.10, 15.90],
+      "ref_range": [17.05, 17.85],
+      "camera": { "fov": 28, "pitch_deg": 18, "az_deg": 12, "dist": 2.50, "target": [0.0, 1.36, 0.14] },
+      "key_action": "Chopsticks lift golden crab piece dead-center (~30% frame width)."
+    },
+    {
+      "shot_id": "fry_spider",
+      "station": "fry",
+      "time_range": [15.90, 17.33],
+      "ref_range": [18.60, 20.03],
+      "camera": { "fov": 34, "pitch_deg": 38, "az_deg": 12, "dist": 4.05, "target": [0.0, 1.25, 0.08] },
+      "key_action": "Fine-mesh spider holds elevated draining crab centered through 17.12s before clean exit."
+    },
+    {
+      "shot_id": "sauce_pour",
+      "station": "sauce",
+      "time_range": [17.33, 18.45],
+      "ref_range": [21.13, 22.25],
+      "camera": { "fov": 35, "pitch_deg": 44, "az_deg": 12, "dist": 4.15, "target": [0.0, 0.78, 0.08] },
+      "key_action": "Low close bowl lip pours glossy amber salted-egg paste via wide tapered flat ribbon into dead-center wok mound."
+    },
+    {
+      "shot_id": "sauce_bloom",
+      "station": "sauce",
+      "time_range": [18.45, 20.90],
+      "ref_range": [22.25, 24.70],
+      "camera": { "fov": 35, "pitch_deg": 44, "az_deg": 14, "dist": 4.05, "target": [0.0, 0.78, 0.08] },
+      "key_action": "Stacked paste dollops bloom into swirling golden foam."
+    },
+    {
+      "shot_id": "toss_add",
+      "station": "toss",
+      "time_range": [20.90, 22.25],
+      "ref_range": [26.20, 27.55],
+      "camera": { "fov": 35, "pitch_deg": 46, "az_deg": 14, "dist": 4.45, "target": [0.0, 0.86, 0.08] },
+      "key_action": "Ingredients drop while bottom emulsion absorbs cleanly by 22.15s."
+    },
+    {
+      "shot_id": "toss_wave",
+      "station": "toss",
+      "time_range": [22.25, 24.90],
+      "ref_range": [27.55, 30.20],
+      "camera": { "fov": 35, "pitch_deg": 14, "az_deg": 20, "dist": 5.10, "target": [0.0, 1.56, 0.06] },
+      "key_action": "4 high-arc wok tosses throw ingredients into top third of frame cleanly below HUD."
+    },
+    {
+      "shot_id": "payoff_claw",
+      "station": "payoff",
+      "time_range": [24.90, 27.50],
+      "ref_range": [38.60, 41.20],
+      "camera": { "fov": 30, "pitch_deg": 15, "az_deg": 4, "dist": 2.58, "target": [-0.18, 1.06, 0.92] },
+      "key_action": "Centered living cracked claw exposes jagged flaky white meat over warm cooked background crab mound."
+    },
+    {
+      "shot_id": "payoff_drink",
+      "station": "payoff",
+      "time_range": [27.50, 30.90],
+      "ref_range": [46.40, 49.80],
+      "camera": { "fov": 30, "pitch_deg": 11, "az_deg": 4, "dist": 3.65, "target": [1.48, 0.56, -0.52] },
+      "key_action": "Centered glass (~70% width) packed with 18 large ice blocks clearly visible through translucent backlit citrus pour."
+    },
+    {
+      "shot_id": "hero_return",
+      "station": "hero",
+      "time_range": [30.90, 32.00],
+      "ref_range": [52.40, 53.50],
+      "camera": { "fov": 33, "pitch_deg": 29, "az_deg": 3, "dist": 4.75, "target": [-0.26, 0.52, 0.28] },
+      "key_action": "Warm cooked hero platter wrap matching t=0 identically."
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "fps": 60,
+  "frames": 1920,
+  "substeps": 4,
+  "cuts": [],
+  "trajectory": {
+    "maxStep": 0.30,
+    "maxAngleStepDeg": 30,
+    "accelWarn": 0.12,
+    "ignore": ["steam*"]
+  },
+  "shape": {
+    "maxBoxStepRatio": 0.25,
+    "maxWorldSize": 50,
+    "ignore": ["steam*"]
+  },
+  "colliders": {
+    "knife_blade": {
+      "object": "knife",
+      "shape": "box",
+      "size": [0.6, 0.02, 0.12],
+      "offset": [0, 0, 0],
+      "rotationDeg": [0, 0, 0]
+    },
+    "spoon_tip": {
+      "object": "spoon",
+      "shape": "sphere",
+      "radius": 0.03,
+      "offset": [0, 0.4, 0]
+    },
+    "whisk": {
+      "object": "whisk",
+      "shape": "capsule",
+      "a": [0, 0, 0],
+      "b": [0, 0.5, 0],
+      "radius": 0.04
+    },
+    "bowl_outer": {
+      "object": "bowl",
+      "shape": "box",
+      "size": [1.8, 0.7, 1.8],
+      "offset": [0, 0.35, 0]
+    }
+  },
+  "pairs": [
+    {
+      "a": "knife_blade",
+      "b": "bowl_outer",
+      "maxDepth": 0.003,
+      "allow": [
+        {
+          "from": 120,
+          "to": 180,
+          "maxDepth": 0.05,
+          "reason": "blade enters cucumber above board"
+        }
+      ]
+    }
+  ],
+  "contain": [
+    {
+      "collider": "spoon_tip",
+      "container": "bowl",
+      "profile": [[0.05, 0.30], [0.9, 1.0]],
+      "margin": 0.01,
+      "from": 300,
+      "to": 420
+    }
+  ],
+  "rest": [
+    {
+      "object": "cookie_1",
+      "topOf": "board",
+      "topY": 0.12,
+      "tolerance": 0.01,
+      "from": 0,
+      "to": 600
+    }
+  ],
+  "nameplate": {
+    "match": "Deconstructia",
+    "samples": [5, 3],
+    "minVisible": 0.9,
+    "minPixelHeight": 6,
+    "hudFraction": 0.13
+  },
+  "outline": {
+    "acknowledge": [
+      {
+        "code": "outline-coincident",
+        "objects": ["a", "b"],
+        "reason": "intentional inner lining shares outer shell bounds"
+      }
+    ]
+  }
+}

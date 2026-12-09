@@ -1,0 +1,147 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Recipe Reel Motion & Geometry QA Spec",
+  "description": "Quantitative collision, containment, rest, trajectory, shape, nameplate, and outline-lint rules enforced across every frame and substep.",
+  "type": "object",
+  "properties": {
+    "fps": { "type": "integer", "minimum": 1, "default": 60 },
+    "frames": { "type": "integer", "minimum": 2, "default": 1920 },
+    "substeps": { "type": "integer", "minimum": 1, "default": 4 },
+    "cuts": {
+      "type": "array",
+      "description": "Additional zero-based cut frame indices where n-1 -> n trajectory/shape steps are skipped.",
+      "items": { "type": "integer", "minimum": 0 }
+    },
+    "trajectory": {
+      "type": "object",
+      "properties": {
+        "maxStep": { "type": "number", "exclusiveMinimum": 0, "default": 0.30 },
+        "maxAngleStepDeg": { "type": "number", "exclusiveMinimum": 0, "default": 30 },
+        "accelWarn": { "type": "number", "exclusiveMinimum": 0, "default": 0.12 },
+        "ignore": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "shape": {
+      "type": "object",
+      "properties": {
+        "maxBoxStepRatio": { "type": "number", "exclusiveMinimum": 0, "default": 0.25 },
+        "maxWorldSize": { "type": "number", "exclusiveMinimum": 0, "default": 50 },
+        "ignore": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "colliders": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["object", "shape"],
+        "properties": {
+          "object": { "type": "string" },
+          "shape": { "type": "string", "enum": ["box", "sphere", "capsule"] },
+          "offset": { "type": "array", "items": { "type": "number" }, "minItems": 3, "maxItems": 3 },
+          "rotationDeg": { "type": "array", "items": { "type": "number" }, "minItems": 3, "maxItems": 3 },
+          "size": { "type": "array", "items": { "type": "number" }, "minItems": 3, "maxItems": 3 },
+          "radius": { "type": "number", "exclusiveMinimum": 0 },
+          "a": { "type": "array", "items": { "type": "number" }, "minItems": 3, "maxItems": 3 },
+          "b": { "type": "array", "items": { "type": "number" }, "minItems": 3, "maxItems": 3 }
+        }
+      }
+    },
+    "pairs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["a", "b"],
+        "properties": {
+          "a": { "type": "string" },
+          "b": { "type": "string" },
+          "maxDepth": { "type": "number", "minimum": 0, "default": 0.003 },
+          "allow": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["from", "to", "maxDepth", "reason"],
+              "properties": {
+                "from": { "type": "integer", "minimum": 0 },
+                "to": { "type": "integer", "minimum": 1 },
+                "maxDepth": { "type": "number", "minimum": 0 },
+                "reason": { "type": "string", "minLength": 1 }
+              }
+            }
+          }
+        }
+      }
+    },
+    "contain": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["collider", "container", "profile"],
+        "properties": {
+          "collider": { "type": "string" },
+          "container": { "type": "string" },
+          "profile": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "array",
+              "items": { "type": "number" },
+              "minItems": 2,
+              "maxItems": 2
+            }
+          },
+          "margin": { "type": "number", "default": 0.01 },
+          "from": { "type": "integer", "minimum": 0 },
+          "to": { "type": "integer", "minimum": 1 }
+        }
+      }
+    },
+    "rest": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["object", "topOf", "topY"],
+        "properties": {
+          "object": { "type": "string" },
+          "topOf": { "type": "string" },
+          "topY": { "type": "number" },
+          "tolerance": { "type": "number", "minimum": 0, "default": 0.01 },
+          "from": { "type": "integer", "minimum": 0 },
+          "to": { "type": "integer", "minimum": 1 }
+        }
+      }
+    },
+    "nameplate": {
+      "type": ["object", "boolean"],
+      "properties": {
+        "match": { "type": "string", "default": "Deconstructia" },
+        "samples": {
+          "type": "array",
+          "items": { "type": "integer", "minimum": 1 },
+          "minItems": 2,
+          "maxItems": 2,
+          "default": [5, 3]
+        },
+        "minVisible": { "type": "number", "minimum": 0, "maximum": 1, "default": 0.9 },
+        "minPixelHeight": { "type": "number", "minimum": 0, "default": 6 },
+        "hudFraction": { "type": "number", "minimum": 0, "maximum": 1, "default": 0.13 }
+      }
+    },
+    "outline": {
+      "type": "object",
+      "properties": {
+        "acknowledge": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["code", "objects", "reason"],
+            "properties": {
+              "code": { "type": "string" },
+              "objects": { "type": "array", "items": { "type": "string" } },
+              "reason": { "type": "string", "minLength": 1 }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "seconds": 24,
+  "music": {
+    "voice_profile": "soft_rhodes",
+    "seed": 202,
+    "symmetric_loop": true,
+    "darkness": 0.14,
+    "grit": 0.29,
+    "brightness": 0.86,
+    "density": 0.7,
+    "beat_anchors": [
+      [
+        0,
+        0
+      ],
+      [
+        6,
+        12
+      ],
+      [
+        12,
+        24
+      ],
+      [
+        18,
+        40
+      ],
+      [
+        24,
+        52
+      ]
+    ],
+    "climax_times_s": [
+      18
+    ],
+    "cue_points_sec": [
+      [
+        0,
+        "groove"
+      ],
+      [
+        4.36,
+        "bright"
+      ],
+      [
+        7.25,
+        "groove"
+      ],
+      [
+        10.04,
+        "bright"
+      ],
+      [
+        12.89,
+        "groove"
+      ],
+      [
+        15.4,
+        "build"
+      ],
+      [
+        18,
+        "drop_b"
+      ],
+      [
+        21.14,
+        "groove"
+      ]
+    ],
+    "action_cues": [
+      {
+        "time_s": 1.26,
+        "kind": "melody_duck",
+        "depth": 0.25,
+        "pre_ms": 15,
+        "hold_ms": 30,
+        "rel_ms": 140,
+        "snap_16th": false
+      },
+      {
+        "time_s": 1.99,
+        "kind": "melody_duck",
+        "depth": 0.25,
+        "pre_ms": 15,
+        "hold_ms": 30,
+        "rel_ms": 140,
+        "snap_16th": false
+      },
+      {
+        "time_s": 5.08,
+        "kind": "melody_duck",
+        "depth": 0.18,
+        "pre_ms": 15,
+        "hold_ms": 30,
+        "rel_ms": 140,
+        "snap_16th": false
+      },
+      {
+        "time_s": 10.23,
+        "kind": "melody_duck",
+        "depth": 0.31,
+        "pre_ms": 15,
+        "hold_ms": 30,
+        "rel_ms": 140,
+        "snap_16th": false
+      },
+      {
+        "time_s": 13.02,
+        "kind": "melody_duck",
+        "depth": 0.24,
+        "pre_ms": 15,
+        "hold_ms": 30,
+        "rel_ms": 140,
+        "snap_16th": false
+      },
+      {
+        "time_s": 16.1,
+        "kind": "melody_duck",
+        "depth": 0.22,
+        "pre_ms": 15,
+        "hold_ms": 30,
+        "rel_ms": 140,
+        "snap_16th": false
+      },
+      {
+        "time_s": 18.0,
+        "kind": "melody_duck",
+        "depth": 0.2,
+        "pre_ms": 15,
+        "hold_ms": 30,
+        "rel_ms": 140,
+        "snap_16th": false
+      },
+      {
+        "time_s": 19.16,
+        "kind": "melody_duck",
+        "depth": 0.2,
+        "pre_ms": 15,
+        "hold_ms": 30,
+        "rel_ms": 140,
+        "snap_16th": false
+      },
+      {
+        "time_s": 20.46,
+        "kind": "melody_duck",
+        "depth": 0.2,
+        "pre_ms": 15,
+        "hold_ms": 30,
+        "rel_ms": 140,
+        "snap_16th": false
+      },
+      {
+        "time_s": 21.14,
+        "kind": "melody_duck",
+        "depth": 0.3,
+        "pre_ms": 15,
+        "hold_ms": 30,
+        "rel_ms": 140,
+        "snap_16th": false
+      }
+    ]
+  },
+  "cues": [
+    {
+      "at": 1.26,
+      "kind": "crack",
+      "gain": 0.28
+    },
+    {
+      "at": 1.99,
+      "kind": "crack",
+      "gain": 0.28
+    },
+    {
+      "at": 10.23,
+      "kind": "pour",
+      "length": 0.52,
+      "gain": 0.22
+    },
+    {
+      "at": 18,
+      "kind": "shake",
+      "gain": 0.2
+    },
+    {
+      "at": 21.14,
+      "kind": "herbs",
+      "gain": 0.15
+    }
+  ]
+}

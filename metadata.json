@@ -1,0 +1,5 @@
+{
+  "name": "Deconstructia Recipe Reel Studio",
+  "description": "Interactive 3D pixel-art cooking reel studio with Three.js ink-outline rendering, deterministic Motion QA verification, and Procedural Symphony score & Foley preview.",
+  "requestFramePermissions": []
+}
